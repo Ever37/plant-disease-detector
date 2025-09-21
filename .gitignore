@@ -1,0 +1,8 @@
+# Ignorar las carpetas de datos
+data/
+
+# Ignorar las carpetas de modelos entrenados
+models/
+
+# Ignorar los entornos virtuales
+venv/
